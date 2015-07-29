@@ -28,5 +28,3 @@ You can send the invitation message with your unique link, to all your friends t
 **Note:**
 
 Your friend or the user whom you are inviting can be a non-WeChat user (a user who's never signed up for WeChat) or a user who had used WeChat before 30-JUN-2014 but hasn't opened the WeChat app on his phone since. If such a user (your friend) registers on WeChat by clicking on your unique URL links, entering all the required details and sends a message to you on WeChat, you will be eligible for the reward of Rs.25/- free recharge per successfully invited user.
-
-If you face any issues related to WeRefer program, please write to us on rewards@10cindia.com with subject line _" WeRefer:<your issue> "_
