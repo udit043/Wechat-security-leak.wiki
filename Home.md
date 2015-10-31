@@ -1,4 +1,4 @@
-# Welcome to the Wechat-security-leak wiki!
+![](https://db.tt/38onvKaC)# Welcome to the Wechat-security-leak wiki!
 
 
 ![](http://33.media.tumblr.com/avatar_25aaa2634bd4_128.png)
